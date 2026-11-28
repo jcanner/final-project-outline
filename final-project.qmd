@@ -1,0 +1,110 @@
+---
+title: "Final Project - TITLE"
+author: "Name 1, Name 2, Name 3"
+format: html
+execute:
+  echo: false
+  warning: false
+  message: false
+embed-resources: true
+---
+
+
+## Author Contributions
+
+<!-- Here is an example of something you often see in journal articles. Author contributions listed things that you did in the paper. Each member should have how they contributed listed out. If you worked together on all parts, then you would have the same lists, so overlap is expected. -->
+
+- Name 1: cleaned data, wrote results, reviewed paper  
+- Name 2: made graphs, wrote discussion, reviewed paper  
+- Name 3: worked on code, wrote intro, reviewed paper  
+
+
+
+```{r}
+#| label: load-packages
+#| include: false
+# should be typical packages used in class for graphs and summary stats
+
+
+```
+
+<!-- Instructions -->
+<!-- Be sure no code or code output are shown in the final product, but all code INCLUDING condition checks should be included. Only graphs or tables should be visible as output. -->
+
+
+```{r}
+#| label: read-data
+#read in and clean data here
+#data should be saved in the data folder unless too large
+```
+
+
+
+## Introduction
+
+<!-- Provide informative background and clear motivation of your research -->
+<!-- Include literature review (at least 5 references; 3 from academic papers) related to the -->
+
+
+## Objective(s)
+<!-- Clearly state objective(s) of data analysis (e.g., hypothesis testing, estimation using CI). -->
+
+
+## Methods
+<!-- Explain how data were (Make sure to report the sample size or group sizes.) -->
+<!-- Explain statistical method(s) used to address each -->
+<!-- State the hypotheses and parameter(s) of interest. (Define notations when appropriate. Make sure you define the parameter(s) of interest in the context.) -->
+
+
+
+## Results
+<!-- Provide meaningful descriptive statistics (e.g., percent, mean, Q1, Q2, Q3, etc). -->
+<!-- Report statistics relevant to objectives (point estimate, confidence interval, p-value, etc). -->
+<!-- Interpret the statistics in the context -->
+<!-- Include helpful table(s) and figure(s) with captions (and titles and labels for figures). Make sure you explain and refer to them in the result section -->
+
+```{r}
+#| label: graphs
+#| fig-cap: "Figure 1: ADD CAPTION HERE"
+
+# here is a structure for code chunks that contain graphs
+```
+
+
+```{r}
+#| label: tables
+#if you want to make your tables look nice, try using the gt package and the function gt()
+#you do not have to include a table but you if you do, try to make it look nice
+```
+
+
+```{r}
+#| label: condition-checks
+#use this for any condition check code. These should not be included in the report but should be checked in order to discuss limitations
+```
+
+
+```{r}
+#| label: hypothesis-tests
+#use this for any tests. Do not include print out code from the tests, but provide interpretations and evaluations of the values in the text of results
+```
+
+
+```{r}
+#| label: confidence-intervals
+#use this for any CIs. Do not include the print out code from the CI, but provide interpretations and evaluations of the values in the text of results
+```
+
+
+
+## Discussion
+<!-- Summarize findings -->
+<!-- Discuss scientific and/or practical implications -->
+<!-- Discuss limitation of the data (simple Random sample? Experiment? Observation?) -->
+<!-- State the conclusion -->
+
+
+
+## References 
+
+<!---(at least 5 references; 3 from academic papers, include data source reference if appropriate) -->
