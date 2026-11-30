@@ -31,11 +31,14 @@ embed-resources: true
 <!-- Instructions -->
 <!-- Be sure no code or code output are shown in the final product, but all code INCLUDING condition checks should be included. Only graphs or tables should be visible as output. -->
 
+<!-- NO AI should be used for writing or coding except for data cleaning where indicated -->
+
 
 ```{r}
 #| label: read-data
 #read in and clean data here
 #data should be saved in the data folder unless too large
+#data cleaning is the only component where you can use AI to help (but I bet asking your professor for help will be faster). If you use AI, you should export the conversation and cite the usage and model (e.g. Chat GPT-6).
 ```
 
 
@@ -58,10 +61,13 @@ embed-resources: true
 
 
 ## Results
-<!-- Provide meaningful descriptive statistics (e.g., percent, mean, Q1, Q2, Q3, etc). -->
+<!-- Provide and interpret meaningful descriptive statistics (e.g., percent, mean, Q1, Q2, Q3, etc). You don't need to provide interpretations for all of them, just those that are relevant -->
 <!-- Report statistics relevant to objectives (point estimate, confidence interval, p-value, etc). -->
 <!-- Interpret the statistics in the context -->
 <!-- Include helpful table(s) and figure(s) with captions (and titles and labels for figures). Make sure you explain and refer to them in the result section -->
+
+
+<!-- NO AI USE FOR CODE IN THIS SECTION -->
 
 ```{r}
 #| label: graphs
