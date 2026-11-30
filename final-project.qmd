@@ -114,3 +114,21 @@ embed-resources: true
 ## References 
 
 <!---(at least 5 references; 3 from academic papers, include data source reference if appropriate) -->
+
+<!-- Cite your use of R and packages as well -->
+
+R. Pruim, D. T. Kaplan and N. J. Horton. The mosaic Package: Helping Students to   'Think with Data' Using R (2017). The R Journal, 9(1):77-102.
+
+Kaplan D, Pruim R (2026). _ggformula: Formula Interface to the Grammar
+  of Graphics_. doi:10.32614/CRAN.package.ggformula
+  <https://doi.org/10.32614/CRAN.package.ggformula>. R package version
+  2.0.0, <https://CRAN.R-project.org/package=ggformula>.
+
+Wickham H, Averick M, Bryan J, Chang W, McGowan LD, François R,
+  Grolemund G, Hayes A, Henry L, Hester J, Kuhn M, Pedersen TL, Miller E,
+  Bache SM, Müller K, Ooms J, Robinson D, Seidel DP, Spinu V, Takahashi
+  K, Vaughan D, Wilke C, Woo K, Yutani H (2019). “Welcome to the
+  tidyverse.” _Journal of Open Source Software_, *4*(43), 1686.
+  doi:10.21105/joss.01686 <https://doi.org/10.21105/joss.01686>.
+
+
