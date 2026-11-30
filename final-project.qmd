@@ -117,7 +117,7 @@ embed-resources: true
 
 <!-- Cite your use of R and packages as well -->
 
-R. Pruim, D. T. Kaplan and N. J. Horton. The mosaic Package: Helping Students to   'Think with Data' Using R (2017). The R Journal, 9(1):77-102.
+Pruim R., Kaplan D. T.,  and Horton, N. J.. The mosaic Package: Helping Students to   'Think with Data' Using R (2017). The R Journal, 9(1):77-102.
 
 Kaplan D, Pruim R (2026). _ggformula: Formula Interface to the Grammar
   of Graphics_. doi:10.32614/CRAN.package.ggformula
